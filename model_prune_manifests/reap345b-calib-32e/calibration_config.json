@@ -1,0 +1,11 @@
+{
+  "batch_size": 4,
+  "data_jsonl": "/root/wangxuan/deepseekv3.2-prune/run_vllm/multifieldqa_en.jsonl",
+  "device": "cuda:1",
+  "dtype": "bfloat16",
+  "experts_per_group_to_keep": 4,
+  "max_seq_len": 1024,
+  "model_dir": "/home/models/DeepSeek-V3.2-REAP-345B-A37B",
+  "sample_count": 128,
+  "target_routed_experts": 32
+}
